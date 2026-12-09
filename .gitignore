@@ -1,0 +1,17 @@
+# 虚拟环境（133MB，不进仓库，别人 clone 自己建）
+.venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时文件
+.tmp/
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
