@@ -1,4 +1,4 @@
-total=0
+total_bmi=0
 level_thin=0
 level_normal=0
 level_fat=0
@@ -23,6 +23,7 @@ for bmi in range(5):
         level_over +=1
     total_bmi += bmi
 print(total_bmi)
+print(f"平均bmi为{total_bmi/5:.2f}")
 print(f"共有bmi偏瘦{level_thin}个")
 print(f"共有bmi正常{level_normal}个")
 print(f"共有bmi超重{level_fat}个")
